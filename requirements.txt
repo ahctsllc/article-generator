@@ -63,7 +63,7 @@ langcodes==3.3.0
 langdetect==1.0.9
 language-detector==5.0.2
 logzero==1.7.0
-lxml==4.8.0
+lxml==6.1.0
 Markdown==3.3.4
 markdown2==2.4.3
 markdownify==0.11.2
