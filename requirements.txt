@@ -45,7 +45,7 @@ hpack==3.0.0
 hstspreload==2021.12.1
 htmldate==1.2.1
 httpcore==0.9.1
-httplib2==0.20.4
+httplib2==0.32.0
 httpx==0.13.3
 hyperframe==5.2.0
 hyperlink==21.0.0
