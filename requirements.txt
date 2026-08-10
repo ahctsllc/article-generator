@@ -14,7 +14,7 @@ cryptography==37.0.2
 cssselect==1.1.0
 cyrtranslit==1.0
 dateparser==1.1.1
-Django==4.0.4
+Django==5.2.16
 django-ckeditor==6.4.0
 django-compat==1.0.15
 django-cors-headers==3.11.0
