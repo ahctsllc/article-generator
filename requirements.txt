@@ -102,7 +102,7 @@ six==1.16.0
 sniffio==1.2.0
 soupsieve==2.3.2.post1
 spin-rewriter-api==1.0.0
-sqlparse==0.4.2
+sqlparse==0.6.0
 textblob==0.17.1
 tinysegmenter==0.3
 tld==0.12.6
